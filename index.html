@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>จองข้าวดอนยาง</title>
+<meta name="claude:search" content="แอปจองข้าวปลอดสารล่วงหน้าของโรงเรียนวัดดอนยาง ผู้ปกครองเลือกข้าวและจอง ติดตามสถานะด้วยรหัสจอง อ่านบันทึกจากแปลงนาที่นักเรียนเขียน ครูดูยอดจอง ปรับราคา และทำฉลาก QR Code ภาพประกอบทุ่งนาสีสดใส Rice pre-order app, school farm shop, community supported agriculture.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf2,#10241c);--card:light-dark(#fff,#19352a);--ink:light-dark(#173324,#f3f7e8);--mut:light-dark(#4d6657,#b5cbbb);--line:light-dark(#d9e6cf,#315444);--green:light-dark(#12803c,#5fd486);--leaf:#1d9a4b;--sun:#ffc928;--sky:light-dark(#59c9ee,#174a6b);--pink:light-dark(#d92f6a,#ff86ae);--soft:light-dark(#e9f8d8,#214738);--field:#7cc651;--field2:#4fa83d;--on:light-dark(#fff,#0c2117)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Prompt,"Noto Sans Thai",Tahoma,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,6vw,52px);line-height:1.2;font-weight:700}h2{font-size:clamp(25px,4vw,34px);line-height:1.3;font-weight:700}h3{font-size:19px;line-height:1.4;font-weight:600}
+.w{width:min(1160px,100% - 32px);margin-inline:auto}.band{padding-block:clamp(28px,4vw,52px)}.mut{color:var(--mut)}.sm{font-size:14px}.err{color:var(--pink);font-weight:500}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 22px;border:0;border-radius:14px;background:var(--green);color:var(--on);font-weight:600;text-decoration:none}
+.btn.sun{background:var(--sun);color:#3a2a00}.btn.line{background:none;color:var(--green);box-shadow:inset 0 0 0 2px var(--green)}.btn:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+label{display:grid;gap:4px;font-weight:500}input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-size:16px}textarea{min-height:88px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{width:24px;min-height:24px;flex:none;accent-color:var(--leaf)}
+.card{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 0 0 1px var(--line)}.g{display:grid;gap:16px}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sp{justify-content:space-between}
+.two{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.two{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start}}
+.auto{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+[hidden]{display:none!important}svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body data-stage="0">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M6 8h12l2 13H4zM9 8c0-6 6-6 6 0M12 12v5M9.5 14.5h5"/></symbol>
+<symbol id="i-track" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M8 11l2 2 4-4"/></symbol>
+<symbol id="i-story" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></symbol>
+<symbol id="i-class" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/></symbol>
+<symbol id="i-admin" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol>
+<symbol id="tuft" viewBox="0 0 40 44"><g fill="none" stroke="var(--field2)" stroke-width="4" stroke-linecap="round"><path d="M20 44Q18 20 6 10M20 44Q20 18 20 4M20 44Q22 20 34 10"/></g><g class="ear" fill="#ffd84a"><ellipse cx="7" cy="12" rx="4" ry="8" transform="rotate(-35 7 12)"/><ellipse cx="20" cy="8" rx="4" ry="8"/><ellipse cx="33" cy="12" rx="4" ry="8" transform="rotate(35 33 12)"/></g></symbol>
+<symbol id="kid" viewBox="0 0 90 150"><path d="M33 100l-4 46h13l4-34 5 34h13l-5-46z" fill="#2563b8"/><path d="M28 62q17-9 35 0l4 42H25z" fill="#e8344e"/><path d="M57 64q8-4 10 0l4 40h-7z" fill="#bb2239"/><path d="M30 68L12 92M62 68l18 18" stroke="#c98455" stroke-width="9" stroke-linecap="round"/><circle cx="46" cy="44" r="17" fill="#d99567"/><path d="M40 46h.1M52 46h.1" stroke="#3a2114" stroke-width="4" stroke-linecap="round"/><path d="M41 52q5 5 10 0" fill="none" stroke="#3a2114" stroke-width="2.5" stroke-linecap="round"/><path d="M12 36Q46-8 80 36Q46 46 12 36z" fill="#f6cf63"/><path d="M46 13Q66 16 80 36Q62 42 48 41z" fill="#dfae3a"/></symbol>
+</svg>
+
+<style>
+nav{position:fixed;z-index:9;inset:auto 0 0;background:var(--card);box-shadow:0 -1px 0 var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom,0)}
+nav b{display:none}nav button{flex:1;border:0;background:none;min-height:64px;padding:6px 0;display:grid;justify-items:center;align-content:center;font-size:13px;line-height:1.4;color:var(--mut)}
+nav button[aria-current]{color:var(--green);font-weight:600;box-shadow:inset 0 4px 0 var(--green)}
+@media(min-width:860px){body{padding-bottom:0}nav{position:sticky;top:0;inset:0 0 auto;padding:0 max(16px,(100vw - 1160px)/2);align-items:center;gap:4px;box-shadow:0 1px 0 var(--line)}nav b{display:block;margin-right:auto;font-size:20px;color:var(--green)}nav button{flex:none;display:flex;align-items:center;gap:8px;font-size:16px;padding:0 14px}nav svg.i{width:22px;height:22px}}
+#bar{background:var(--sun);color:#3a2a00;padding:8px 16px;text-align:center;font-size:14px}
+#toast{position:fixed;z-index:20;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:14px;width:max-content;max-width:calc(100% - 32px)}
+</style>
+<nav aria-label="เมนูหลัก"><b>จองข้าวดอนยาง</b>
+<button data-go="home"><svg class="i"><use href="#i-home"/></svg>หน้าแรก</button><button data-go="book"><svg class="i"><use href="#i-book"/></svg>จองข้าว</button><button data-go="track"><svg class="i"><use href="#i-track"/></svg>ติดตาม</button><button data-go="story"><svg class="i"><use href="#i-story"/></svg>เรื่องเล่า</button><button data-go="class"><svg class="i"><use href="#i-class"/></svg>ห้องเรียน</button><button data-go="admin"><svg class="i"><use href="#i-admin"/></svg>ครู</button></nav>
+<div id="bar" hidden></div>
+<main>
+
+<style>
+.hero{background:var(--sky);position:relative;overflow:hidden}.hero .w{position:relative;z-index:1;padding-top:clamp(24px,4vw,48px)}.hero h1,.hero p{max-width:620px;color:light-dark(#0b3348,#f3f9ff)}.hero p{font-size:18px;margin:8px 0 18px}
+.scene{display:block;width:100%;height:clamp(230px,34vw,430px);margin-top:-6px}
+.far{fill:light-dark(#8fd0c0,#25586a)}.mid{fill:light-dark(#4fae7b,#1d5a4c)}.near{fill:light-dark(#2c8f57,#17493a)}
+body[data-stage="0"]{--field:#a9845a;--field2:#7a9e3b}body[data-stage="1"]{--field:#8edbe6;--field2:#4db748}body[data-stage="2"]{--field:#8fd552;--field2:#32a03c}body[data-stage="3"],body[data-stage="4"],body[data-stage="5"]{--field:#f7c93c;--field2:#c79a1d}
+.ear{display:none}body[data-stage="3"] .ear,body[data-stage="4"] .ear,body[data-stage="5"] .ear{display:inline}
+.steps{background:var(--leaf);color:#fff}.steps ol{list-style:none;margin-block:0;padding:18px 0;display:flex;gap:8px;overflow-x:auto}.steps li{flex:1 0 112px;padding:10px;border-radius:14px;text-align:center;line-height:1.4;background:#137537}.steps li.now{background:var(--sun);color:#3a2a00;font-weight:600}.steps small{display:block;font-size:13px;font-weight:400}
+.prod{display:grid;gap:10px;align-content:start}.pic{border-radius:16px;height:150px;display:grid;place-items:center;overflow:hidden}.pic svg{height:142px}.price{font-size:28px;font-weight:700;color:var(--green);line-height:1.2}
+.meter{height:12px;border-radius:9px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:var(--pink);border-radius:9px}
+.how{background:light-dark(#ffe27a,#4a3f12)}.how .auto>div{display:grid;gap:4px;align-content:start}
+</style>
+<section id="v-home" class="view">
+<div class="hero"><div class="w"><h1>ข้าวปลอดสารดอนยาง</h1><p id="heroText">จองก่อนดำนา โรงเรียนได้ทุนปลูก คุณได้ข้าวที่นักเรียนโรงเรียนวัดดอนยางร่วมปลูกและเล่าเรื่องให้ฟัง</p><div class="row"><button class="btn sun" data-go="book">จองข้าว</button><button class="btn" style="background:light-dark(#0b4a68,#d4efff);color:light-dark(#fff,#0b3348)" data-go="story">ดูเรื่องเล่าจากนา</button></div></div>
+<svg class="scene" viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ภาพวาดทุ่งนา ภูเขา และนักเรียนในนาข้าว">
+<circle cx="930" cy="95" r="62" fill="#ffd93b"/><g fill="#fff" opacity=".85"><path d="M560 98q8-34 42-28 16-30 48-12 34-8 38 26 26 0 26 22H540q0-8 20-8z"/><path d="M1040 170q6-24 30-20 14-20 36-6 24-4 26 18 18 0 18 14h-128q2-6 18-6z"/></g>
+<path class="far" d="M0 250Q130 120 260 200T520 170T760 210T1000 150T1200 220V430H0z"/><path class="mid" d="M0 275Q180 205 360 250T720 240T1200 255V430H0z"/>
+<g class="near"><path d="M0 290Q300 262 600 284T1200 276V430H0z"/></g>
+<g id="palms" stroke-linecap="round"></g>
+<path d="M0 316Q300 292 600 308T1200 300V430H0z" fill="var(--field)"/><path d="M0 362Q400 336 800 356T1200 346V356Q900 364 800 366T0 374z" fill="#8a6237"/><path d="M0 374Q400 346 800 366T1200 356V430H0z" fill="var(--field)"/><g id="tufts"></g>
+<use href="#kid" x="700" y="236" width="90" height="150"/><use href="#kid" x="835" y="222" width="80" height="134"/><use href="#kid" x="215" y="248" width="86" height="144"/></svg></div>
+<div class="steps"><ol class="w" id="stages"></ol></div>
+<div class="band w g"><div class="row sp"><h2 id="seasonT">เปิดจองรอบนี้</h2><span class="mut sm" id="sampleNote"></span></div><div class="auto" id="prods"></div></div>
+<div class="how"><div class="band w g"><h2>จองหนึ่งถุง ช่วยใครบ้าง</h2><div class="auto"><div><h3>ชาวนาและโรงเรียน</h3><p>รู้ยอดก่อนปลูก วางแผนได้ และขายตรงโดยไม่ผ่านคนกลาง</p></div><div><h3>ครอบครัวผู้ซื้อ</h3><p>รู้ว่าข้าวมาจากแปลงไหน ปลูกอย่างไร ผ่านบันทึกของนักเรียน</p></div><div><h3>นักเรียน</h3><p>ได้ฝึกปลูก คิดต้นทุน เขียนเรื่อง ออกแบบฉลาก และขายจริง</p></div></div></div></div>
+</section>
+
+<style>
+.pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.qty{display:flex;align-items:center;gap:6px}.qty button{width:46px;height:46px;border-radius:50%;border:0;background:var(--soft);font-size:24px;line-height:1;color:var(--green)}.qty output{min-width:34px;text-align:center;font-weight:600;font-size:20px}
+.tot{background:var(--soft);border-radius:16px;padding:14px 18px}.tot b{font-size:28px}.code{font-size:clamp(34px,9vw,52px);font-weight:700;color:var(--green);line-height:1.2;letter-spacing:.03em}
+</style>
+<section id="v-book" class="view" hidden><div class="band w g"><h2>จองข้าว</h2>
+<div id="done" class="card g" hidden></div>
+<form id="bookForm" class="two" novalidate><div class="card g"><h3>เลือกข้าว</h3><div id="picks"></div><div class="tot row sp"><span>รวม</span><b id="total">0 บาท</b></div><p class="sm mut" id="payT"></p></div>
+<div class="card g"><h3>ผู้จอง</h3><label>ชื่อผู้จอง<input id="bName" autocomplete="name" maxlength="80"></label><label>เบอร์โทรศัพท์<input id="bPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14"></label><label>การรับข้าว<select id="bShip"><option>รับที่โรงเรียน</option><option>จัดส่งถึงบ้าน</option></select></label><label id="addrL" hidden>ที่อยู่จัดส่ง<textarea id="bAddr" maxlength="300" autocomplete="street-address"></textarea></label><label>ข้อความถึงนักเรียน (ไม่บังคับ)<input id="bNote" maxlength="200"></label><label class="chk"><input type="checkbox" id="bOk"><span class="sm">ยินยอมให้โรงเรียนเก็บชื่อ เบอร์โทร และที่อยู่ เพื่อติดต่อและส่งข้าวรอบนี้เท่านั้น</span></label><p class="err" id="bErr" role="alert"></p><button class="btn" id="bGo">ยืนยันการจอง</button></div></form></div></section>
+
+<style>.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}.tl li{padding:0 0 18px 34px;position:relative}.tl li::before{content:"";position:absolute;left:4px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--line)}.tl li:not(:last-child)::after{content:"";position:absolute;left:11px;top:24px;bottom:-2px;width:3px;background:var(--line)}.tl li.on::before{background:var(--pink)}.tl li.on{font-weight:600}</style>
+<section id="v-track" class="view" hidden><div class="band w g"><h2>ติดตามการจอง</h2><div class="two"><div class="card g" id="trackOut"><p class="mut">กรอกรหัสจองและเลขท้ายเบอร์โทร 4 ตัว สถานะล่าสุดจะแสดงตรงนี้</p></div><form id="trackForm" class="card g" style="order:-1"><label>รหัสจอง<input id="tCode" placeholder="เช่น DY7K2QM" maxlength="10" autocapitalize="characters"></label><label>เลขท้ายเบอร์โทร 4 ตัว<input id="tLast" inputmode="numeric" maxlength="4"></label><p class="err" id="tErr" role="alert"></p><button class="btn">ดูสถานะ</button></form></div></div></section>
+
+<style>.sthead{background:light-dark(#ff9ebd,#6b2342)}.log{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}.tag{display:inline-block;background:var(--soft);color:var(--green);font-weight:600;font-size:14px;border-radius:9px;padding:2px 10px}a{color:var(--green)}</style>
+<section id="v-story" class="view" hidden><div class="sthead"><div class="band w"><h2>เรื่องเล่าจากนา</h2><p>บันทึกที่นักเรียนเขียนระหว่างปลูกข้าวถุงที่คุณจอง สแกน QR Code บนถุงแล้วมาหน้านี้ได้เลย</p></div></div><div class="band w two"><div><h3>บันทึกรอบนี้</h3><div id="logs"></div></div><div class="card g"><h3>นาข้าวของเราที่ผ่านมา</h3><ul class="tl"><li class="on">9 มิถุนายน 2569<p class="mut" style="font-weight:400">ถอนกล้า ดำนา ร่วมกับผู้ปกครองและ อสม. รพ.สต.บ้านปลายท่า</p></li><li class="on">20 กันยายน 2566<p class="mut" style="font-weight:400">เก็บเกี่ยวเรียบร้อย ได้ข้าวไว้เป็นอาหารกลางวันในเทอมถัดไป</p></li><li class="on">5 กรกฎาคม 2566<p class="mut" style="font-weight:400">อนุบาลเรียนหน่วยข้าวแสนอร่อย เดินดูต้นข้าวและวิธีทำนา</p></li></ul><p class="sm mut">จากโพสต์บนเพจโรงเรียนวัดดอนยาง</p></div></div></section>
+
+<style>.subj{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.subj article{border-radius:18px;padding:18px;color:#10251a;display:grid;gap:6px;align-content:start}.res{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.res div{background:var(--soft);border-radius:14px;padding:12px}.res b{display:block;font-size:24px;line-height:1.3}</style>
+<section id="v-class" class="view" hidden><div class="band w g"><h2>ห้องเรียนนาข้าว</h2><p class="mut">ภารกิจจริงจากการจองข้าว ใช้ได้ครบ 8 กลุ่มสาระ</p><div class="subj" id="subj"></div>
+<div class="two"><div class="card g"><h3>คิดต้นทุนและกำไร</h3><div class="auto"><label>ต้นทุนทั้งหมด (บาท)<input id="cCost" inputmode="decimal" value="6000"></label><label>จำนวนถุงที่ได้<input id="cBags" inputmode="numeric" value="200"></label><label>ราคาขายต่อถุง (บาท)<input id="cPrice" inputmode="decimal" value="60"></label></div><p class="sm mut">ตัวเลขเริ่มต้นเป็นตัวอย่าง ให้นักเรียนใส่ข้อมูลจริงของแปลง</p></div><div class="res" id="cOut" aria-live="polite"></div></div></div></section>
+
+<style>.kpi{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:760px){.kpi{grid-template-columns:repeat(4,minmax(0,1fr))}}.kpi div{border-radius:18px;padding:16px;color:#10251a;line-height:1.4}.kpi b{display:block;font-size:clamp(24px,4vw,34px);line-height:1.25}
+.tabs{display:flex;gap:8px;overflow-x:auto}.tabs button{flex:none;border:0;min-height:44px;padding:0 18px;border-radius:12px;background:var(--soft)}.tabs [aria-pressed=true]{background:var(--green);color:var(--on);font-weight:600}
+.ord{display:grid;gap:8px 18px;padding:16px 0;border-bottom:1px solid var(--line)}@media(min-width:700px){.ord{grid-template-columns:minmax(0,1fr) 220px;align-items:center}}.pe{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 0;border-bottom:1px solid var(--line)}@media(min-width:700px){.pe{grid-template-columns:3fr 1fr 1fr 1fr}}.pe .full{grid-column:1/-1}@media(min-width:700px){.pe .full{grid-column:auto}}canvas{width:100%;max-width:340px;border-radius:14px;box-shadow:0 0 0 1px var(--line)}</style>
+<section id="v-admin" class="view" hidden><div class="band w g"><div class="row sp"><h2>ห้องครู</h2><button class="btn line" id="reload">โหลดข้อมูลล่าสุด</button></div>
+<form id="pinForm" class="card g" style="max-width:420px" hidden><label>รหัสครู<input id="pin" type="password" inputmode="numeric" autocomplete="off"></label><p class="err" id="pErr" role="alert"></p><button class="btn">เข้าใช้งาน</button></form>
+<div id="adm" class="g" hidden><div class="kpi" id="kpi"></div><div class="tabs" id="tabs"><button data-tab="orders" aria-pressed="true">รายการจอง</button><button data-tab="log">เขียนบันทึก</button><button data-tab="label">ฉลาก QR</button><button data-tab="set">ตั้งค่า</button></div>
+<div data-p="orders" class="card g"><div class="row"><label style="flex:2 1 200px">ค้นหา<input id="oQ" type="search" placeholder="ชื่อ เบอร์ หรือรหัส"></label><label style="flex:1 1 160px">สถานะ<select id="oS"></select></label></div><div id="olist"></div><div class="row"><button class="btn line" id="csv">บันทึกเป็นไฟล์ CSV</button><button class="btn line" id="demo">แสดงข้อมูลตัวอย่าง</button></div></div>
+<form data-p="log" id="logForm" class="card g" hidden><div class="auto"><label>วันที่<input id="lDate" type="date"></label><label>ช่วงงาน<select id="lStage"></select></label><label>ผู้เขียน เช่น ชั้น ป.5<input id="lWho" maxlength="60"></label></div><label>เกิดอะไรขึ้นในนาวันนี้<textarea id="lText" maxlength="1500"></textarea></label><label>ลิงก์คลิปหรือภาพ (ไม่บังคับ)<input id="lLink" type="url" placeholder="https://" maxlength="400"></label><p class="sm mut">หน้านี้ทุกคนอ่านได้ ควรใช้ชื่อชั้นแทนชื่อจริงของนักเรียน และขออนุญาตผู้ปกครองก่อนลงภาพ</p><p class="err" id="lErr" role="alert"></p><button class="btn">เผยแพร่บันทึก</button><div id="alogs"></div></form>
+<div data-p="label" class="card two" hidden><div class="g"><h3>ฉลากติดถุงข้าว</h3><label>ลิงก์ที่ใส่ใน QR Code<input id="qUrl" type="url" placeholder="https://"></label><label>ชื่อข้าวบนฉลาก<input id="qName" value="ข้าวปลอดสารดอนยาง" maxlength="40"></label><label>น้ำหนักสุทธิ<input id="qKg" value="1 กิโลกรัม" maxlength="30"></label><p class="err" id="qErr" role="alert"></p><button class="btn" id="qSave" type="button">บันทึกเป็นภาพ PNG</button></div><canvas id="cv" width="900" height="1200" role="img" aria-label="ตัวอย่างฉลากถุงข้าวพร้อม QR Code"></canvas></div>
+<form data-p="set" id="setForm" class="card g" hidden><div class="auto"><label>ชื่อรอบ<input id="sSeason" maxlength="60"></label><label>ตอนนี้อยู่ช่วง<select id="sStage"></select></label><label>กำหนดส่งข้าว<input id="sDue" maxlength="80" placeholder="เช่น ตุลาคม 2570"></label></div><div id="sProds"></div><label>วิธีชำระเงินที่แจ้งลูกค้า<textarea id="sPay" maxlength="400"></textarea></label><button class="btn">บันทึกการตั้งค่า</button></form></div></div></section>
+</main><div id="toast" role="status" hidden></div>
+<script>
+// วาง URL ของ Apps Script Web app (ลงท้ายด้วย /exec) ในเครื่องหมายคำพูด เพื่อให้การจองลง Google Sheet จริง
+window.API_URL="";
+window.BOOT=null/*BOOT*/;</script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N=n=>Number(n||0).toLocaleString('th-TH',{maximumFractionDigits:2});
+const STAGES=['เปิดจอง','ดำนา','ดูแลต้นข้าว','เก็บเกี่ยว','บรรจุถุง','ส่งข้าว'],ST=['รอยืนยัน','ยืนยันแล้ว','ชำระแล้ว','ส่งมอบแล้ว','ยกเลิก'];
+const DEF={season:'รอบนาปี 2570',stage:0,due:'',sample:true,url:'',pay:'หลังจอง ครูจะโทรยืนยันและแจ้งวิธีชำระเงิน ยังไม่ต้องโอนเงินตอนนี้',products:[
+{id:'rice',name:'ข้าวสารปลอดสาร ถุง 1 กก.',desc:'ข้าวจากแปลงนาโรงเรียน พร้อม QR Code เล่าเรื่องบนถุง',price:60,quota:200,on:true},
+{id:'snack',name:'ข้าวแต๋นฝีมือนักเรียน',desc:'ขนมจากกิจกรรม 1 ห้องเรียน 1 อาชีพ',price:35,quota:100,on:true},
+{id:'plot',name:'เจ้าของแปลงนาร่วม',desc:'มีป้ายชื่อครอบครัวในแปลง มาดำนาและเก็บเกี่ยวด้วยกัน เปิดในระยะต่อไป',price:500,quota:10,on:false}]};
+const S={cfg:DEF,logs:[],taken:{},orders:[],cart:{},view:'home',tab:'orders',demo:false,admin:false,last:null};
+const newCode=()=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',r=crypto.getRandomValues(new Uint8Array(5));return'DY'+[...r].map(x=>a[x%32]).join('')};
+const count=os=>{const t={};os.filter(o=>o.status!=='ยกเลิก').forEach(o=>Object.entries(o.items).forEach(([k,v])=>t[k]=(t[k]||0)+v));return t};
+const pub=o=>({code:o.code,name:o.name,items:o.items,total:o.total,status:o.status,ship:o.ship});
+
+// ที่เก็บข้อมูล 3 แบบ: ทดลอง (หน่วยความจำ), ฐานข้อมูลของหน้านี้, Google Sheet ผ่าน Apps Script
+const mem=()=>{let c=DEF,os=[],ls=[];return{kind:'mem',admin:true,
+ boot:async()=>({cfg:c,logs:ls,taken:count(os)}),book:async o=>{o={...o,code:newCode(),status:ST[0],at:Date.now()};os.push(o);return pub(o)},
+ track:async(k,l)=>{const o=os.find(o=>o.code===k&&o.phone.slice(-4)===l);return o?pub(o):null},orders:async()=>os.map(o=>({...o})),
+ status:async(k,s)=>{os.find(o=>o.code===k).status=s},drop:async k=>{os=os.filter(o=>o.code!==k)},log:async l=>{ls=[...ls,{...l,id:newCode()}]},unlog:async i=>{ls=ls.filter(l=>l.id!==i)},save:async x=>{c=x}}};
+const cloud=db=>{const all=async n=>(await db.collection(n).get()).docs.map(d=>({...d.data(),id:d.id}));const stats=async()=>db.doc('pub/stats').set({taken:count(await all('orders'))});return{kind:'db',admin:true,
+ boot:async()=>{const[c,s,l]=await Promise.all([db.doc('pub/config').get(),db.doc('pub/stats').get(),all('logs')]);return{cfg:c.exists?{...DEF,...c.data()}:DEF,taken:s.exists?s.data().taken:{},logs:l}},
+ book:async o=>{o={...o,code:newCode(),status:ST[0],at:Date.now()};await db.doc('orders/'+o.code).set(o);await stats();return pub(o)},
+ track:async(k,l)=>{if(!/^DY[A-Z0-9]{5}$/.test(k))return null;const d=await db.doc('orders/'+k).get(),o=d.exists&&d.data();return o&&o.phone.slice(-4)===l?pub(o):null},
+ orders:()=>all('orders'),status:async(k,s)=>{await db.doc('orders/'+k).update({status:s});await stats()},drop:async k=>{await db.doc('orders/'+k).delete();await stats()},
+ log:async l=>{await db.collection('logs').add(l)},unlog:i=>db.doc('logs/'+i).delete(),save:c=>db.doc('pub/config').set(c)}};
+const gas=()=>{let pin='';const send=(f,a)=>window.BOOT?new Promise((y,n)=>google.script.run.withSuccessHandler(y).withFailureHandler(n).api(f,a,pin)):fetch(window.API_URL,{method:'POST',body:JSON.stringify({f,a,pin})}).then(r=>r.json()),call=async(f,...a)=>{const r=await send(f,a);if(!r||r.error)throw Error(r?.error||'เชื่อมต่อไม่สำเร็จ');return r.ok};return{kind:'gas',admin:false,
+ login:async p=>{pin=p;try{await call('login')}catch(e){pin='';throw e}},boot:async()=>{const r=await call('boot');return{...r,cfg:{...DEF,...r.cfg}}},book:o=>call('book',o),track:(k,l)=>call('track',k,l),orders:()=>call('orders'),status:(k,s)=>call('status',k,s),drop:k=>call('drop',k),log:l=>call('log',l),unlog:i=>call('unlog',i),save:c=>call('save',c)}};
+let api=mem();
+
+const toast=t=>{const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,3500)};
+const act=async(f,b)=>{if(b)b.disabled=true;try{return await f()}catch(e){toast(e&&e.message&&/[ก-๙]/.test(e.message)?e.message:'ทำรายการไม่สำเร็จ ลองใหม่อีกครั้ง');throw e}finally{if(b)b.disabled=false}};
+const quiet=p=>p.catch(()=>{});
+const left=p=>Math.max(0,p.quota-(S.taken[p.id]||0)),items=o=>Object.entries(o.items).map(([k,v])=>(S.cfg.products.find(p=>p.id===k)?.name||k)+' × '+v).join(', ');
+const thDate=d=>{const[y,m,a]=d.split('-').map(Number);return new Date(y,m-1,a).toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'})};
+const art={rice:'<svg viewBox="0 0 120 150"><path d="M26 28h68l8 114H18z" fill="#fff"/><path d="M76 28h18l8 114H80z" fill="#d8ead0"/><path d="M26 28q34-24 68 0l-3-16H29z" fill="#1d9a4b"/><circle cx="60" cy="72" r="24" fill="#ffc928"/><path d="M60 90V56M60 66q-12-2-12-12M60 66q12-2 12-12M60 78q-12-2-12-12M60 78q12-2 12-12" stroke="#12803c" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M46 108h28v24H46z" fill="#173324"/><path d="M50 112h8v8h-8zM64 122h6v6h-6zM64 112h4v4h-4z" fill="#fff"/></svg>',
+snack:'<svg viewBox="0 0 150 150"><ellipse cx="75" cy="126" rx="62" ry="14" fill="#a5305a"/><g fill="#f3c063" stroke="#b9782a" stroke-width="4" stroke-dasharray="5 6"><circle cx="48" cy="92" r="30"/><circle cx="102" cy="92" r="30"/><circle cx="75" cy="50" r="30"/></g><path d="M58 40q16-12 32 2M30 84q16-12 32 2M86 84q16-12 32 2" stroke="#7a3b12" stroke-width="5" fill="none" stroke-linecap="round"/></svg>',
+plot:'<svg viewBox="0 0 170 150"><path d="M0 112q80-20 170 0v38H0z" fill="#4fa83d"/><path d="M52 66h8v60h-8zM112 66h8v60h-8z" fill="#7a4a22"/><path d="M34 26h104v50H34z" fill="#f6cf63"/><path d="M34 66h104v10H34z" fill="#d6a53a"/><path d="M86 62q-20-12-14-22 8-8 14 2 6-10 14-2 6 10-14 22z" fill="#d92f6a"/></svg>'},bg=['light-dark(#bfeaf7,#1c5470)','light-dark(#ffd3e0,#6b2342)','light-dark(#fff0a8,#5a4c14)'];
+
+function draw(){const c=S.cfg;document.body.dataset.stage=c.stage;
+ $('stages').innerHTML=STAGES.map((s,i)=>`<li class="${i===c.stage?'now':''}"${i===c.stage?' aria-current="step"':''}>${s}<small>${i<c.stage?'เรียบร้อย':i===c.stage?'ตอนนี้':'ถัดไป'}</small></li>`).join('');
+ {const o=$('stages'),n=o.children[c.stage];o.scrollLeft=n.offsetLeft-o.offsetLeft-20}$('seasonT').textContent=c.season;$('sampleNote').textContent=c.sample?'ราคาและจำนวนเป็นตัวอย่าง ครูปรับได้ในห้องครู':c.due?'กำหนดส่งข้าว '+c.due:'';
+ $('prods').innerHTML=c.products.map((p,i)=>{const l=left(p),pc=p.quota?Math.min(100,(p.quota-l)/p.quota*100):0;return`<article class="card prod"><div class="pic" style="background:${bg[i%3]}">${art[p.id]||art.rice}</div><h3>${E(p.name)}</h3><p class="mut">${E(p.desc)}</p>${p.on?`<div class="price">${N(p.price)} บาท</div><div class="meter"><i style="width:${pc}%"></i></div><p class="sm">จองแล้ว ${N(p.quota-l)} จาก ${N(p.quota)}</p><button class="btn" data-add="${E(p.id)}"${l?'':' disabled'}>${l?'เลือกจอง':'จองเต็มแล้ว'}</button>`:'<span class="tag" style="justify-self:start">เปิดเร็ว ๆ นี้</span>'}</article>`}).join('');
+ $('payT').textContent=c.pay;drawCart();
+ const ls=[...S.logs].sort((a,b)=>b.date<a.date?-1:1);const row=(l,d)=>`<div class="log"><div class="row"><span class="tag">${E(STAGES[l.stage]||'')}</span><span class="mut sm">${E(thDate(l.date))}</span></div><p style="white-space:pre-wrap">${E(l.text)}</p><p class="sm mut">${E(l.who)}</p>${/^https:\/\//.test(l.link||'')?`<a href="${E(l.link)}" target="_blank" rel="noopener">เปิดคลิปหรือภาพ</a>`:''}${d?`<button type="button" class="btn line" style="justify-self:start" data-unlog="${E(l.id)}">ลบบันทึก</button>`:''}</div>`;
+ $('logs').innerHTML=ls.length?ls.map(l=>row(l)).join(''):'<p class="log mut">รอบนี้ยังไม่มีบันทึก นักเรียนจะเริ่มเขียนเมื่อลงแปลง</p>';$('alogs').innerHTML=ls.map(l=>row(l,1)).join('')}
+function drawCart(){const ps=S.cfg.products.filter(p=>p.on);$('picks').innerHTML=ps.map(p=>`<div class="pick"><div><b>${E(p.name)}</b><p class="sm mut">${N(p.price)} บาท เหลือ ${N(left(p))}</p></div><div class="qty"><button type="button" data-q="-1" data-id="${E(p.id)}" aria-label="ลด ${E(p.name)}">−</button><output>${S.cart[p.id]||0}</output><button type="button" data-q="1" data-id="${E(p.id)}" aria-label="เพิ่ม ${E(p.name)}">+</button></div></div>`).join('')||'<p class="mut">ตอนนี้ยังไม่เปิดจอง</p>';$('total').textContent=N(sum())+' บาท'}
+const sum=()=>S.cfg.products.reduce((t,p)=>t+(p.on?(S.cart[p.id]||0)*p.price:0),0);
+function go(v,push=true){if(!$('v-'+v))v='home';S.view=v;document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+v);document.querySelectorAll('nav button').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(push){scrollTo(0,0);if(!window.BOOT)try{location.hash=v}catch{}}if(v==='admin')quiet(openAdmin());snap()}
+async function load(){const r=await api.boot();S.cfg=r.cfg;S.logs=r.logs;S.taken=r.taken||{};draw()}
+function progress(o){const i=ST.indexOf(o.status);return`<h3>${E(o.code)}</h3><p>${E(items(o))}</p><p>รวม ${N(o.total)} บาท · ${E(o.ship)}</p>`+(i===4?'<p class="err">รายการนี้ถูกยกเลิก</p>':`<ul class="tl">${ST.slice(0,4).map((s,k)=>`<li class="${k<=i?'on':''}">${s}</li>`).join('')}</ul>`)+`<p class="mut">แปลงนาตอนนี้: ${STAGES[S.cfg.stage]}</p>`}
+
+// ห้องครู
+const sampleOrders=()=>[['ผู้ปกครองตัวอย่าง 1',{rice:5},0],['ผู้ปกครองตัวอย่าง 2',{rice:10,snack:2},1],['ร้านค้าตัวอย่าง',{rice:30},2],['ผู้ปกครองตัวอย่าง 3',{snack:6},2],['ผู้ปกครองตัวอย่าง 4',{rice:3,snack:1},3]].map(([name,it,s],i)=>({code:'DEMO'+(i+1),name,phone:'055555000'+i,ship:'รับที่โรงเรียน',items:it,total:Object.entries(it).reduce((t,[k,v])=>t+v*(S.cfg.products.find(p=>p.id===k)?.price||0),0),status:ST[s],at:Date.now()-i*864e5,demo:true}));
+const list=()=>S.demo?sampleOrders():S.orders;
+async function openAdmin(){const ok=api.admin;$('pinForm').hidden=ok;$('adm').hidden=!ok;if(!ok)return;fillSet();S.orders=await act(()=>api.orders());drawAdmin()}
+function drawAdmin(){const os=list(),a=os.filter(o=>o.status!==ST[4]),paid=a.filter(o=>ST.indexOf(o.status)>=2),m=x=>x.reduce((t,o)=>t+o.total,0);
+ $('kpi').innerHTML=[['รายการจอง',a.length,'#9be3f5'],['ข้าวที่จอง (ถุง)',count(os).rice||0,'#b9ec8d'],['ยอดจอง (บาท)',m(a),'#ffd64d'],['รับเงินแล้ว (บาท)',m(paid),'#ffabc6']].map(([t,v,c])=>`<div style="background:${c}">${t}<b>${N(v)}</b></div>`).join('');
+ const q=$('oQ').value.trim().toLowerCase(),s=$('oS').value,f=os.filter(o=>(!s||o.status===s)&&(!q||(o.code+o.name+o.phone).toLowerCase().includes(q))).sort((x,y)=>y.at-x.at);
+ $('olist').innerHTML=f.map(o=>`<div class="ord"><div><b>${E(o.name)}</b> <span class="mut">${E(o.code)}</span><p>${E(items(o))} · ${N(o.total)} บาท</p><p class="sm mut">${E(o.phone)} · ${E(o.ship)}${o.addr?' · '+E(o.addr):''}${o.note?' · “'+E(o.note)+'”':''}</p></div><div class="g" style="gap:8px"><select data-st="${E(o.code)}" aria-label="สถานะของ ${E(o.name)}"${o.demo?' disabled':''}>${ST.map(x=>`<option${x===o.status?' selected':''}>${x}</option>`).join('')}</select>${o.status===ST[4]&&!o.demo?`<button class="btn line" data-drop="${E(o.code)}">ลบข้อมูลผู้จอง</button>`:''}</div></div>`).join('')||`<p class="log mut">${os.length?'ไม่พบรายการที่ค้นหา':'ยังไม่มีการจอง รายการใหม่จะแสดงที่นี่'}</p>`;
+ $('demo').textContent=S.demo?'ซ่อนข้อมูลตัวอย่าง':'แสดงข้อมูลตัวอย่าง'}
+function fillSet(){const c=S.cfg;$('sSeason').value=c.season;$('sStage').value=c.stage;$('sDue').value=c.due;$('sPay').value=c.pay;if(!$('qUrl').value)$('qUrl').value=c.url||(window.BOOT?.url?BOOT.url+'?p=story':/\.github\.io$/.test(location.hostname)?location.origin+location.pathname+'#story':'');
+ $('sProds').innerHTML=c.products.map((p,i)=>`<div class="pe"><label class="full">สินค้า<input id="p${i}n" value="${E(p.name)}" maxlength="80"></label><label>ราคา (บาท)<input id="p${i}p" inputmode="decimal" value="${E(p.price)}"></label><label>จำนวนรับจอง<input id="p${i}q" inputmode="numeric" value="${E(p.quota)}"></label><label class="chk" style="align-self:center"><input type="checkbox" id="p${i}o"${p.on?' checked':''}><span>เปิดจอง</span></label></div>`).join('')}
+async function tab(t){S.tab=t;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===t));document.querySelectorAll('[data-p]').forEach(e=>e.hidden=e.dataset.p!==t);if(t==='label')label();snap()}
+async function label(){const c=$('cv'),x=c.getContext('2d'),u=$('qUrl').value.trim();try{await Promise.all([document.fonts.load('700 60px Prompt','ข้าว'),document.fonts.load('500 30px Prompt','ข้าว')])}catch{}
+ const t=(s,y,z,w=500,f='#173324')=>{x.fillStyle=f;let k=z;do{x.font=`${w} ${k}px Prompt,Tahoma,sans-serif`;k-=2}while(x.measureText(s).width>800&&k>16);x.fillText(s,450,y)};x.textAlign='center';
+ x.fillStyle='#fffdf2';x.fillRect(0,0,900,1200);x.fillStyle='#59c9ee';x.fillRect(0,0,900,350);x.fillStyle='#ffd93b';x.beginPath();x.arc(800,70,46,0,7);x.fill();x.fillStyle='#4fae7b';x.beginPath();x.moveTo(0,300);x.quadraticCurveTo(220,190,450,280);x.quadraticCurveTo(700,190,900,290);x.lineTo(900,350);x.lineTo(0,350);x.fill();x.fillStyle='#f7c93c';x.fillRect(0,330,900,70);
+ t($('qName').value,190,78,700,'#0b3348');t('โรงเรียนวัดดอนยาง',480,46,600);
+ const ok=/^https:\/\/\S+$/.test(u)&&window.qrcode;$('qErr').textContent=u&&!ok?'ลิงก์ต้องขึ้นต้นด้วย https://':'';$('qSave').disabled=!ok;
+ if(ok){const q=qrcode(0,'M');q.addData(unescape(encodeURIComponent(u)));q.make();const n=q.getModuleCount(),z=Math.floor(480/(n+8)),o=(900-z*n)/2,oy=530+z*4;x.fillStyle='#fff';x.fillRect(o-z*4,530,z*(n+8),z*(n+8));x.fillStyle='#000';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))x.fillRect(o+k*z,oy+r*z,z,z)}else{x.strokeStyle='#d9e6cf';x.lineWidth=4;x.strokeRect(230,540,440,440);t('ใส่ลิงก์เพื่อสร้าง QR',770,34)}
+ t('สแกนอ่านเรื่องเล่าจากนักเรียน',1065,36,600,'#d92f6a');t('น้ำหนักสุทธิ '+$('qKg').value+'  ·  '+S.cfg.season,1130,32)}
+async function save(name,blob){if(window.claude?.use){const d=await claude.use('downloads');if(!d)return toast('มุมมองนี้บันทึกไฟล์ไม่ได้');try{await d.save({filename:name,data:blob})}catch{toast('ยังไม่ได้บันทึกไฟล์')}return}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+function calc(){const n=i=>parseFloat($(i).value.replace(/,/g,''))||0,c=n('cCost'),b=n('cBags'),p=n('cPrice'),g=b*p-c;$('cOut').innerHTML=[['ต้นทุนต่อถุง',b?N(c/b)+' บาท':'-'],['รายได้ทั้งหมด',N(b*p)+' บาท'],[g<0?'ขาดทุน':'กำไร',N(Math.abs(g))+' บาท'],['ต้องขายให้ถึง',p?N(Math.ceil(c/p))+' ถุง':'-']].map(([t,v])=>`<div>${t}<b>${v}</b></div>`).join('')}
+
+// เก็บร่างที่กำลังกรอกไว้เมื่อหน้าอัปเดต (ไม่เก็บรหัสครู)
+const KEEP=['bName','bPhone','bShip','bAddr','bNote','tCode','lWho','lText','lLink','cCost','cBags','cPrice'];
+function snap(){window.claude?.hot?.snapshot(()=>({v:S.view,t:S.tab,c:S.cart,f:Object.fromEntries(KEEP.map(i=>[i,$(i).value]))}))}
+
+addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go){go(d.go);if(d.go!=='admin')quiet(load())}
+ else if(d.add){S.cart[d.add]=S.cart[d.add]||1;$('done').hidden=true;$('bookForm').hidden=false;drawCart();go('book')}
+ else if(d.q){const p=S.cfg.products.find(p=>p.id===d.id);S.cart[p.id]=Math.min(left(p),Math.max(0,(S.cart[p.id]||0)+ +d.q));drawCart();document.querySelector(`[data-q="${d.q}"][data-id="${CSS.escape(d.id)}"]`)?.focus();snap()}
+ else if(d.tab)tab(d.tab);
+ else if(d.drop||d.unlog){if(!d.sure){d.sure=1;b.textContent='กดอีกครั้งเพื่อลบ';return}quiet(act(async()=>{if(d.drop){await api.drop(d.drop);await load();await openAdmin()}else{await api.unlog(d.unlog);await load()}toast('ลบแล้ว')},b))}});
+addEventListener('input',e=>{const i=e.target.id;if(/^c[CBP]/.test(i))calc();if(i==='oQ')drawAdmin();if(/^q[UNK]/.test(i))label();snap()});
+addEventListener('change',e=>{const t=e.target;if(t.id==='bShip')$('addrL').hidden=t.selectedIndex!==1;if(t.id==='oS')drawAdmin();if(t.dataset.st)quiet(act(async()=>{await api.status(t.dataset.st,t.value);await load();S.orders=await api.orders();drawAdmin();toast('ปรับสถานะแล้ว')},t).catch(()=>drawAdmin()))});
+$('bookForm').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),ph=v('bPhone').replace(/\D/g,''),it=Object.fromEntries(S.cfg.products.filter(p=>p.on&&S.cart[p.id]).map(p=>[p.id,S.cart[p.id]])),ship=$('bShip').selectedIndex===1;
+ const m=!Object.keys(it).length?'เลือกข้าวอย่างน้อย 1 รายการ':!v('bName')?'กรอกชื่อผู้จอง':!/^0\d{8,9}$/.test(ph)?'เบอร์โทรต้องขึ้นต้นด้วย 0 และมี 9 หรือ 10 หลัก':ship&&!v('bAddr')?'กรอกที่อยู่จัดส่ง':!$('bOk').checked?'กดยินยอมให้เก็บข้อมูลก่อนจอง':'';$('bErr').textContent=m;if(m)return;
+ quiet(act(async()=>{const o=await api.book({name:v('bName'),phone:ph,ship:$('bShip').value,addr:ship?v('bAddr'):'',note:v('bNote'),items:it,total:sum()});S.cart={};e.target.reset();$('addrL').hidden=true;e.target.hidden=true;$('done').hidden=false;$('done').innerHTML=`<h3>จองเรียบร้อย เก็บรหัสนี้ไว้</h3><div class="code">${E(o.code)}</div><p>${E(items(o))} รวม ${N(o.total)} บาท</p><p class="mut">${E(S.cfg.pay)}</p><div class="row"><button class="btn" id="cp">คัดลอกรหัส</button><button class="btn line" id="again">จองเพิ่ม</button></div>`;$('cp').onclick=()=>navigator.clipboard.writeText(o.code).then(()=>toast('คัดลอกรหัสแล้ว'),()=>toast('จดรหัส '+o.code));$('again').onclick=()=>{$('done').hidden=true;$('bookForm').hidden=false};$('tCode').value=o.code;scrollTo(0,0);snap();await load()},$('bGo')))};
+$('trackForm').onsubmit=e=>{e.preventDefault();const k=$('tCode').value.trim().toUpperCase(),l=$('tLast').value.trim();$('tErr').textContent='';if(!k||!/^\d{4}$/.test(l)){$('tErr').textContent='กรอกรหัสจองและเลขท้าย 4 ตัวให้ครบ';return}quiet(act(async()=>{const o=await api.track(k,l);if(o)$('trackOut').innerHTML=progress(o);else $('tErr').textContent='ไม่พบรายการ ตรวจรหัสและเลขท้ายเบอร์โทรอีกครั้ง'},e.submitter))};
+$('pinForm').onsubmit=e=>{e.preventDefault();$('pErr').textContent='';api.login($('pin').value).then(()=>{api.admin=true;$('pin').value='';return openAdmin()}).catch(x=>$('pErr').textContent=x.message||'เข้าใช้งานไม่สำเร็จ')};
+$('logForm').onsubmit=e=>{e.preventDefault();const t=$('lText').value.trim(),k=$('lLink').value.trim(),n=new Date(),d=$('lDate').value||[n.getFullYear(),String(n.getMonth()+1).padStart(2,0),String(n.getDate()).padStart(2,0)].join('-');$('lErr').textContent=!t?'เขียนเรื่องราวก่อนเผยแพร่':k&&!/^https:\/\//.test(k)?'ลิงก์ต้องขึ้นต้นด้วย https://':'';if($('lErr').textContent)return;quiet(act(async()=>{await api.log({date:d,stage:+$('lStage').value,who:$('lWho').value.trim()||'นักเรียนโรงเรียนวัดดอนยาง',text:t,link:k});$('lText').value=$('lLink').value=$('lDate').value='';await load();toast('เผยแพร่แล้ว')},e.submitter))};
+$('setForm').onsubmit=e=>{e.preventDefault();const num=i=>Math.max(0,parseFloat($(i).value.replace(/,/g,''))||0),c={...S.cfg,season:$('sSeason').value.trim()||DEF.season,stage:+$('sStage').value,due:$('sDue').value.trim(),pay:$('sPay').value.trim(),sample:false,products:S.cfg.products.map((p,i)=>({...p,name:$('p'+i+'n').value.trim()||p.name,price:num('p'+i+'p'),quota:Math.floor(num('p'+i+'q')),on:$('p'+i+'o').checked}))};quiet(act(async()=>{await api.save(c);await load();toast('บันทึกการตั้งค่าแล้ว')},e.submitter))};
+$('reload').onclick=e=>quiet(act(async()=>{await load();if(api.admin)await openAdmin();toast('ข้อมูลล่าสุดแล้ว')},e.target));$('demo').onclick=()=>{S.demo=!S.demo;drawAdmin()};
+$('csv').onclick=()=>{const q=s=>{s=String(s??'');if(/^[=+\-@]/.test(s))s="'"+s;return'"'+s.replace(/"/g,'""')+'"'};save('รายการจองข้าวดอนยาง.csv',new Blob(['\ufeff'+[['รหัส','วันที่','ชื่อ','เบอร์','รายการ','รวม','รับข้าว','ที่อยู่','ข้อความ','สถานะ'],...list().map(o=>[o.code,new Date(o.at).toLocaleString('th-TH'),o.name,o.phone+' ',items(o),o.total,o.ship,o.addr,o.note,o.status])].map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv'}))};
+$('qSave').onclick=()=>$('cv').toBlob(b=>save('ฉลากข้าวดอนยาง.png',b));
+
+const opt=a=>a.map((s,i)=>`<option value="${i}">${s}</option>`).join('');$('lStage').innerHTML=$('sStage').innerHTML=opt(STAGES);$('oS').innerHTML='<option value="">ทั้งหมด</option>'+ST.map(s=>`<option>${s}</option>`).join('');
+$('subj').innerHTML=[['คณิตศาสตร์','คิดต้นทุนต่อถุง ทำกราฟยอดจองจากห้องครู','#ffd64d'],['วิทยาศาสตร์และเทคโนโลยี','วัดความสูงต้นข้าวทุกสัปดาห์ เทียบแปลงที่ใช้ปุ๋ยหมัก','#9be3f5'],['ภาษาไทย','เขียนเรื่องเล่าจากนา 1 ย่อหน้าต่อช่วงงาน','#ffabc6'],['สังคมศึกษา ศาสนาและวัฒนธรรม','สัมภาษณ์ชาวนาเรื่องราคาข้าวและประเพณีลงแขก','#ffc08a'],['สุขศึกษาและพลศึกษา','สำรวจอาหารกลางวันและสารเคมีตกค้างที่ควรรู้','#b9ec8d'],['ศิลปะ','ออกแบบฉลากและภาพประกอบถุงข้าว','#d9b8ff'],['การงานอาชีพ','บรรจุถุง ดูแลรายการจอง และฝึกไลฟ์ขาย','#8fe3c5'],['ภาษาต่างประเทศ','แปลชื่อและคำอธิบายข้าวเป็นฉลากสองภาษา','#ffe9a3']].map(([t,d,c])=>`<article style="background:${c}"><h3>${t}</h3><p>${d}</p></article>`).join('');
+let h='';for(const[y,n,z]of[[300,26,30],[352,22,42],[388,18,54]])for(let i=0;i<n;i++)h+=`<use href="#tuft" x="${i*1200/n+(y%3)*9}" y="${y+Math.sin(i*1.3)*4-6}" width="${z}" height="${z*1.1}"/>`;$('tufts').innerHTML=h;
+$('palms').innerHTML=[[420,292,1],[470,290,.75],[1090,286,1.1]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})" fill="none"><path d="M0 10Q6-40 0-86" stroke="#7a4a22" stroke-width="8"/><path d="M0-86Q-26-104-46-78M0-86Q-34-86-42-58M0-86Q26-104 46-78M0-86Q34-86 42-58M0-86Q-4-112-22-116M0-86Q8-112 24-114" stroke="#1f8a45" stroke-width="9"/></g>`).join('');
+calc();draw();go(window.BOOT?.page||location.hash.slice(1)||'home',false);addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v&&v!==S.view&&$('v-'+v))go(v,false)});
+const back=d=>{if(!d||!d.f)return;KEEP.forEach(i=>{if(d.f[i]!=null)$(i).value=d.f[i]});S.cart=d.c||{};$('addrL').hidden=$('bShip').selectedIndex!==1;drawCart();calc();if(d.t)tab(d.t);if(d.v)go(d.v,false)};
+if(window.claude?.hot?.ready)claude.hot.ready(back);
+const bar=t=>{$('bar').textContent=t;$('bar').hidden=!t};
+(async()=>{if(window.BOOT||window.API_URL){api=gas();if(S.view==='admin')quiet(openAdmin());bar('กำลังโหลดข้อมูล');try{await load();bar('')}catch{bar('โหลดข้อมูลไม่สำเร็จ ลองเปิดหน้านี้ใหม่')}return}
+ if(!window.claude?.use){bar('โหมดทดลอง ข้อมูลที่กรอกจะหายเมื่อปิดหน้านี้');return}
+ bar('กำลังเชื่อมต่อข้อมูล');const late=setTimeout(()=>bar('โหมดทดลอง ข้อมูลที่กรอกจะหายเมื่อปิดหน้านี้'),1e4);let ok=false;try{if(window.claude?.use){const[db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(db){const c=cloud(db),edit=u&&await u.canEdit();if(edit){api=c;await load();ok=true}else{const r=await c.boot(),t=mem();await t.save(r.cfg);api={...t,boot:async()=>{const x=await t.boot();return{...x,logs:[...r.logs,...x.logs]}}};await load()}}}}catch{}
+ clearTimeout(late);bar(ok?'':'โหมดทดลอง ข้อมูลที่กรอกจะหายเมื่อปิดหน้านี้');if(S.view==='admin')quiet(openAdmin())})();
+}</script></body></html>
